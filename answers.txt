@@ -1,0 +1,41 @@
+ASSIGNMENT 2 - ANSWERS
+=====================
+
+1. CODE EXPLANATIONS:
+
+process_creation.c:
+- Demonstrates process creation using fork() system call
+- fork() creates a child process that is an exact copy of the parent
+- Returns 0 to child process, child's PID to parent process, -1 if failed
+- Shows parent-child relationship and process IDs
+
+file1.c and file2.c:
+- file1.c contains function definition for hello()
+- file2.c contains function declaration and main() function
+- Demonstrates separate compilation and linking
+- Linker combines object files from both files into one executable
+
+simple_program.c:
+- Simple program that prints a message
+- Used to demonstrate dynamic library loading with ldd
+
+2. JOB OF THE LINKER:
+- Combines multiple object files (.o) into a single executable
+- Resolves external references between files
+- Links library functions used in the program
+- Handles symbol table and memory allocation
+- Example: Links hello() from file1.c with main() from file2.c
+
+3. JOB OF THE LOADER:
+- Loads executable file from disk into memory
+- Sets up memory segments (text, data, stack, heap)
+- Resolves dynamic library dependencies at runtime
+- Initializes program environment and starts execution
+- Can be inspected using 'ldd' command to see shared libraries
+
+4. MAKEFILE EXPLANATION:
+- Automates compilation process with dependencies
+- 'all' target builds all programs
+- 'clean' removes compiled files
+- 'test' runs all programs automatically
+- Uses variables for compiler and flags for maintainability
